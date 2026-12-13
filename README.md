@@ -16,7 +16,7 @@
 * **Oczekiwane CTA:** „Poproś o wycenę” / „Zarezerwuj termin”
 
 ### Persona 2: Marek (48 lat) – Przedsiębiorca
-* **Kontekst:** Właściciel kilkugatunkowego auta klasy premium, w którym chce wykonać pełną korektę lakieru i czyszczenie skórzanej tapicerki.
+* **Kontekst:** Właściciel kilkuletniego auta klasy premium, w którym chce wykonać pełną korektę lakieru i czyszczenie skórzanej tapicerki.
 * **Problem:** Obawia się powierzenia wartościowego auta nieprofesjonalnemu zakładowi. Szuka sprawdzonych opinii i autentycznych zdjęć z realizacji.
 * **Urządzenie:** Laptop / Komputer stacjonarny
 * **Oczekiwane CTA:** „Zobacz Galerię” / „Kontakt”

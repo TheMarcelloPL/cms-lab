@@ -54,7 +54,13 @@ W trakcie realizacji projektu w WordPressie wprowadzono świadome uproszczenia w
 ---
 
 ## 6. Środowisko i eksport projektu
-Projekt został zrealizowany w środowisku **WordPress Playground** (ze względu na problemy z uruchomieniem lokalnego Dockera) i wyeksportowany jako kompletne archiwum `wordpress-playground.zip` (zawiera `wp-content/`, bazę danych SQLite, motyw *Twenty Twenty-Five*, tłumaczenie `pl_PL` oraz wtyczkę *Contact Form 7*). W repozytorium pozostawiono także oryginalny plik `docker-compose.yml`.
+Projekt został zrealizowany w środowisku **WordPress Playground** (ze względu na problemy z uruchomieniem lokalnego Dockera).
+
+**Pliki w repozytorium:**
+* **`obsidian-auto-detailing-mp1.zip` (37 MB)** – **finalny, pełny eksport projektu MP1** do zaimportowania w WordPress Playground (dostępny w głównym katalogu repozytorium oraz w zakładce **Releases** jako `obsidian-auto-detailing-mp1`).
+* **`wordpress-playground.zip`** – wcześniejszy/bazowy eksport środowiska (pozostawiony poglądowo).
+* **`wireframe-mp1.pdf`** – wstępny szkic witryny.
+* **`docker-compose.yml`** – oryginalny plik konfiguracyjny z laboratorium (niezmodyfikowany).
 
 Najważniejsze ustawienia WordPressa:
 * **Bezpośrednie odnośniki:** *Nazwa wpisu* (`/%postname%/`).
